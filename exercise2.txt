@@ -1,2 +1,3 @@
 this is the simple project on main branch for exersice 2.
 added from feature-1
+added from feature-2
